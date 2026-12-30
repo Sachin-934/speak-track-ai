@@ -1,0 +1,11 @@
+# SpeakTrack AI — Databricks Apps dependencies
+# Streamlit 1.39+ is required for st.audio_input used by adaptive_plan.py.
+streamlit>=1.39,<2
+databricks-sql-connector
+databricks-sdk
+openai-whisper
+imageio-ffmpeg
+crisperwhisper[transformers]
+numpy
+groq
+requests>=2.31,<3

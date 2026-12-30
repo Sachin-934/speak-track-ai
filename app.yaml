@@ -1,0 +1,17 @@
+
+command:
+  - streamlit
+  - run
+  - app.py
+  - --server.port
+  - "8000"
+  - --server.address
+  - "0.0.0.0"
+
+env:
+  - name: SPEAKTRACK_WAREHOUSE_ID
+    value: "51c61b258db0556f"
+  - name: SPEAKTRACK_ADMIN_USERNAME
+    value: "SACHIN7"
+  - name: SPEAKTRACK_ADMIN_PASSWORD
+    value: "1234567890"
